@@ -1,41 +1,115 @@
 ***VERSION OR EXTRA UPDATED***
-<html>
-<body>
 
-Activity 2.2  : Subsystem List
---
-SL. No. | Subsystem
-1 | MOVEMENT UNIT
-2 | DISPLAYING UNIT
-3 | INDICATION UNIT
-4 | SENSING UNIT 
 
-<!--EndFragment-->
-</body>
-</html>
+<h2>Activity 2.2: Subsystem List</h2>
+<table border="1">
+  <tr>
+    <th>SL. No.</th>
+    <th>Subsystem</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>MOVEMENT UNIT</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>DISPLAYING UNIT</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>INDICATION UNIT</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>SENSING UNIT</td>
+  </tr>
+</table>
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  |   |   |  
--- | -- | -- | --
-MOVEMENT UNIT | DISPLAYING UNIT | INDICATION UNIT |  SENSING UNIT
-Spatial | ✅ | - |  -
-Data | ✅ | - |  -
-Material | ✅ | - | - 
 
-<!--EndFragment-->
-</body>
-</html>
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-DISPLAYING UNIT | MOVEMENT UNIT | INDICATION UNIT | SENSING UNIT
--- | -- | --
-Spatial | ✅ | - | -
-Data | ✅ | - | YES 
-Material | ✅ | - | -
-<!--EndFragment-->
-</body>
-</html>
+
+<table border="1">
+  <tr>
+    <th>Movement Unit</th>
+    <th>Displaying Unit</th>
+    <th>Indication Unit</th>
+    <th>Sensing Unit</th>
+  </tr>
+  <tr>
+    <td>Spatial</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Data</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Material</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+
+<h2>Subsystem Table</h2>
+<table border="1">
+  <tr>
+    <th>Displaying Unit</th>
+    <th>Movement Unit</th>
+    <th>Indication Unit</th>
+    <th>Sensing Unit</th>
+  </tr>
+  <tr>
+    <td>Spatial</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Data</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>Material</td>
+    <td>✅</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+
+<h2>Subsystem Table</h2>
+<table border="1">
+  <tr>
+    <th>Indication Unit</th>
+    <th>Movement Unit</th>
+    <th>Displaying Unit</th>
+    <th>Sensing Unit</th>
+  </tr>
+  <tr>
+    <td>Spatial</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Data</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Material</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+
+Function  tree
+ 
